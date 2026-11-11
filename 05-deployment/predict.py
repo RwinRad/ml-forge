@@ -30,5 +30,5 @@ customer = {
 X = dv.transform([customer])
 y_pred = model.predict_proba(X)[0, 1]
 
-print('input', customer)
-print('churn probability', y_pred)
+print('Input', customer)
+print('Churn probability', y_pred)
